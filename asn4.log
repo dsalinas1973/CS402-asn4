@@ -1,0 +1,1022 @@
+This is TeX, Version 3.14159 (MiKTeX 1.11) (preloaded format=latex 99.1.12)  12 JAN 1999 18:03
+**&latex asn4.tex
+(asn4.tex
+LaTeX2e <1998/06/01>
+Babel <v3.6j> and hyphenation patterns for english, german, loaded.
+(latex209.def
+File: latex209.def 1998/05/13 v0.52 Standard LaTeX file
+
+
+          Entering LaTeX 2.09 COMPATIBILITY MODE
+ *************************************************************
+    !!WARNING!!    !!WARNING!!    !!WARNING!!    !!WARNING!!   
+ 
+ This mode attempts to provide an emulation of the LaTeX 2.09
+ author environment so that OLD documents can be successfully
+ processed. It should NOT be used for NEW documents!
+ 
+ New documents should use Standard LaTeX conventions and start
+ with the \documentclass command.
+ 
+ Compatibility mode is UNLIKELY TO WORK with LaTeX 2.09 style
+ files that change any internal macros, especially not with
+ those that change the FONT SELECTION or OUTPUT ROUTINES.
+ 
+ Therefore such style files MUST BE UPDATED to use
+          Current Standard LaTeX: LaTeX2e.
+ If you suspect that you may be using such a style file, which
+ is probably very, very old by now, then you should attempt to
+ get it updated by sending a copy of this error message to the
+ author of that file.
+ *************************************************************
+
+\footheight=\dimen102
+\@maxsep=\dimen103
+\@dblmaxsep=\dimen104
+\@cla=\count79
+\@clb=\count80
+\mscount=\count81
+(tracefnt.sty
+Package: tracefnt 1997/05/29 v3.0j Standard LaTeX package (font tracing)
+\tracingfonts=\count82
+LaTeX Info: Redefining \selectfont on input line 139.
+)
+\symbold=\mathgroup4
+\symsans=\mathgroup5
+\symtypewriter=\mathgroup6
+\symitalic=\mathgroup7
+\symsmallcaps=\mathgroup8
+\symslanted=\mathgroup9
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 331.
+LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 332.
+LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 333.
+LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 339.
+LaTeX Info: Redefining \em on input line 349.
+ (latexsym.sty
+Package: latexsym 1996/11/20 v2.2d Standard LaTeX package (lasy symbols)
+\symlasy=\mathgroup10
+LaTeX Font Info:    Overwriting symbol font `lasy' in version `bold'
+(Font)                  U/lasy/m/n --> U/lasy/b/n on input line 85.
+)
+LaTeX Font Info:    Redeclaring math delimiter \lgroup on input line 413.
+LaTeX Font Info:    Redeclaring math delimiter \rgroup on input line 415.
+LaTeX Font Info:    Redeclaring math delimiter \bracevert on input line 417.
+) (article.cls
+Document Class: article 1998/05/05 v1.3y Standard LaTeX document class
+(size12.clo
+File: size12.clo 1998/05/05 v1.3y Standard LaTeX file (size option)
+)
+\c@part=\count83
+\c@section=\count84
+\c@subsection=\count85
+\c@subsubsection=\count86
+\c@paragraph=\count87
+\c@subparagraph=\count88
+\c@figure=\count89
+\c@table=\count90
+\abovecaptionskip=\skip41
+\belowcaptionskip=\skip42
+Compatibility mode: definition of \rm ignored.
+Compatibility mode: definition of \sf ignored.
+Compatibility mode: definition of \tt ignored.
+Compatibility mode: definition of \bf ignored.
+Compatibility mode: definition of \it ignored.
+Compatibility mode: definition of \sl ignored.
+Compatibility mode: definition of \sc ignored.
+LaTeX Info: Redefining \cal on input line 542.
+LaTeX Info: Redefining \mit on input line 543.
+\bibindent=\dimen105
+)
+No file asn4.aux.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <14.4> on input line 20.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 20.
+LaTeX Font Info:    Try loading font information for U+lasy on input line 20.
+(ulasy.fd
+File: ulasy.fd 1996/11/20 v2.2dLaTeX symbol font definitions
+) [1
+
+]
+No file asn4.toc.
+\tf@toc=\write3
+[2] [3]
+LaTeX Font Info:    Try loading font information for OMS+cmr on input line 86.
+ (omscmr.fd
+File: omscmr.fd 1998/03/27 v2.5g Standard LaTeX font definitions
+)
+LaTeX Font Info:    Font shape `OMS/cmr/m/n' in size <12> not available
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 86.
+ [4] [5] [6] [7] [8] [9] [10] [11] [12] [13] [14] [15]
+Overfull \hbox (50.70026pt too wide) in paragraph at lines 425--425
+[]\OT1/cmtt/m/n/12 Calls:          send_requests in salinas_client.c ... handle
+s user's requests to the[] 
+ []
+
+
+Overfull \hbox (1.30023pt too wide) in paragraph at lines 450--450
+[]\OT1/cmtt/m/n/12 Calls:          SetActiveGroup in salinas_client.c ... sets 
+the active group[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 450--450
+[]                \OT1/cmtt/m/n/12 check_status in libmyrpc.c ........... check
+s status variable for a RPC[] 
+ []
+
+
+Overfull \hbox (44.52525pt too wide) in paragraph at lines 450--450
+[]                \OT1/cmtt/m/n/12 DisplayClientMenu in salinas_client.c ... di
+splays menu of commands[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 450--450
+[]                \OT1/cmtt/m/n/12 DisplayGroupList in salinas_client.c .... di
+splays list of valid groups[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 450--450
+[]                \OT1/cmtt/m/n/12 UserAddRecord in clientcalls.c ........ allo
+ws user to create a message[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 450--450
+[]                \OT1/cmtt/m/n/12 UserReplyRecord in clientcalls.c .... allows
+ user to reply to a message[] 
+ []
+
+
+Overfull \hbox (38.35025pt too wide) in paragraph at lines 450--450
+[]\OT1/cmtt/m/n/12 Description:    This function is loops infinitly until the u
+ser quits the program.[] 
+ []
+
+[16] [17] [18]
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 556--556
+[]\OT1/cmtt/m/n/12 Calls:          write_data in common_sock.c .... writes a ch
+ar array (buffer) to socket[] 
+ []
+
+
+Overfull \hbox (13.65024pt too wide) in paragraph at lines 556--556
+[]                \OT1/cmtt/m/n/12 write_int in common_sock.c.......... write a
+ int to the socket[] 
+ []
+
+
+Overfull \hbox (26.00024pt too wide) in paragraph at lines 556--556
+[]                \OT1/cmtt/m/n/12 write_short in common_sock.c ....... write a
+ short to the socket[] 
+ []
+
+
+Overfull \hbox (26.00024pt too wide) in paragraph at lines 556--556
+[]                \OT1/cmtt/m/n/12 read_short in common_sock.c ........ reads a
+ short to the socket[] 
+ []
+
+
+Overfull \hbox (7.47523pt too wide) in paragraph at lines 556--556
+[]                \OT1/cmtt/m/n/12 read_int in common_sock.c .......... reads a
+n int from socket[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 556--556
+[]                \OT1/cmtt/m/n/12 read_data in common_sock.c .... reads a char
+ array (buffer) from socket[] 
+ []
+
+
+Overfull \hbox (56.87526pt too wide) in paragraph at lines 556--556
+[]                \OT1/cmtt/m/n/12 post_message in i_procedures ....... posts a
+ message to the data base[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 556--556
+[]                \OT1/cmtt/m/n/12 retrieve_message in i_procedures ... retriev
+es a message from data base[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 556--556
+[]                \OT1/cmtt/m/n/12 cancel_message in i_procedures ..... cancels
+ a message in the data base[] 
+ []
+
+[19]
+Overfull \hbox (56.87526pt too wide) in paragraph at lines 556--556
+[]                \OT1/cmtt/m/n/12 list_messages in i_procedures ...... lists m
+essages froma given group[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 556--556
+[]                \OT1/cmtt/m/n/12 list_groups in i_procedures ..... lists avai
+lable groups from data base[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 556--556
+[]                \OT1/cmtt/m/n/12 test_group in i_procedures ... gets the grou
+p name of a group, if valid[] 
+ []
+
+
+Overfull \hbox (38.35025pt too wide) in paragraph at lines 556--556
+[]                \OT1/cmtt/m/n/12 check_status in libmyrpc.c ......... evaluat
+es the value of status[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 556--556
+[]        \OT1/cmtt/m/n/12 stub code. It constitiutes the entirety of our serve
+r stub code.  When a client[] 
+ []
+
+
+Overfull \hbox (44.52525pt too wide) in paragraph at lines 556--556
+[]        \OT1/cmtt/m/n/12 wishes to make an RPC and open a socket, the server 
+thread that handles the[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 556--556
+[]        \OT1/cmtt/m/n/12 "listen"ing for the server will create a new thread 
+just for that RPC, which in[] 
+ []
+
+
+Overfull \hbox (63.05026pt too wide) in paragraph at lines 556--556
+[]         \OT1/cmtt/m/n/12 turn calls this routine.  But before each procedure
+ is called, we mutex it so[] 
+ []
+
+
+Overfull \hbox (44.52525pt too wide) in paragraph at lines 556--556
+[]        \OT1/cmtt/m/n/12 that only one thread may access it. This routine sim
+ply checks what RPC the[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 556--556
+[]        \OT1/cmtt/m/n/12 client wishes to make and handles any socket communi
+cation necessary before the[] 
+ []
+
+
+Overfull \hbox (50.70026pt too wide) in paragraph at lines 556--556
+[]        \OT1/cmtt/m/n/12 RPC is called.  It then calls the correct procedure 
+in i_procedures.c (which[] 
+ []
+
+
+Overfull \hbox (56.87526pt too wide) in paragraph at lines 556--556
+[]        \OT1/cmtt/m/n/12 may or may not return anything other than a success 
+or fail indicator).  When[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 556--556
+[]        \OT1/cmtt/m/n/12 the procedure is finisshed, this routine handles any
+ other socket communication[] 
+ []
+
+
+Overfull \hbox (32.17525pt too wide) in paragraph at lines 556--556
+[]        \OT1/cmtt/m/n/12 necessary (i.e. sending the message text requested, 
+group list, etc ...).[] 
+ []
+
+
+Overfull \hbox (38.35025pt too wide) in paragraph at lines 556--556
+[]        \OT1/cmtt/m/n/12 When a post or cancel request is received, the serve
+r calls functions that[] 
+ []
+
+[20]
+Overfull \hbox (19.82524pt too wide) in paragraph at lines 601--601
+[]                \OT1/cmtt/m/n/12 Fail ...... returned by function; indicates 
+success of function[] 
+ []
+
+
+Overfull \hbox (7.47523pt too wide) in paragraph at lines 601--601
+[]\OT1/cmtt/m/n/12 Calls:          OpenSocket in lib_my_rpc.c .... opens a sock
+et to server stub[] 
+ []
+
+
+Overfull \hbox (63.05026pt too wide) in paragraph at lines 601--601
+[]                \OT1/cmtt/m/n/12 write_data in common_sock.c ... writes a cha
+r array (buffer) to socket[] 
+ []
+
+
+Overfull \hbox (56.87526pt too wide) in paragraph at lines 601--601
+[]        \OT1/cmtt/m/n/12 This function perfroms a RPC to the server to post a
+ message to the database.[] 
+ []
+
+[21]
+Overfull \hbox (26.00024pt too wide) in paragraph at lines 601--601
+[]        \OT1/cmtt/m/n/12 It first opens a socket to the server stub routine. 
+ Then it signals the[] 
+ []
+
+
+Overfull \hbox (1.30023pt too wide) in paragraph at lines 601--601
+[]        \OT1/cmtt/m/n/12 server stub that the client wishes to post a message
+, by writing the[] 
+ []
+
+
+Overfull \hbox (7.47523pt too wide) in paragraph at lines 601--601
+[]        \OT1/cmtt/m/n/12 characters "AM" to the socket.  Then it writes the m
+essage attributes[] 
+ []
+
+
+Overfull \hbox (38.35025pt too wide) in paragraph at lines 601--601
+[]        \OT1/cmtt/m/n/12 (in tmpRec), then the message size, and finally the 
+message text.  Then to[] 
+ []
+
+
+Overfull \hbox (50.70026pt too wide) in paragraph at lines 601--601
+[]        \OT1/cmtt/m/n/12 ensure that the message was posted, it reads a respo
+nse from the socket that[] 
+ []
+
+
+Overfull \hbox (44.52525pt too wide) in paragraph at lines 601--601
+[]        \OT1/cmtt/m/n/12 indicates whether the message was posted to the data
+base, which it returns.[] 
+ []
+
+
+Overfull \hbox (50.70026pt too wide) in paragraph at lines 601--601
+[]        \OT1/cmtt/m/n/12 A timestamp vector is also sent to the server stub a
+nd an updated version is[] 
+ []
+
+
+Overfull \hbox (19.82524pt too wide) in paragraph at lines 625--625
+[]                \OT1/cmtt/m/n/12 Fail ...... returned by function; indicates 
+success of function[] 
+ []
+
+
+Overfull \hbox (7.47523pt too wide) in paragraph at lines 625--625
+[]\OT1/cmtt/m/n/12 Calls:          OpenSocket in lib_my_rpc.c .... opens a sock
+et to server stub[] 
+ []
+
+
+Overfull \hbox (63.05026pt too wide) in paragraph at lines 625--625
+[]                \OT1/cmtt/m/n/12 write_data in common_sock.c ... writes a cha
+r array (buffer) to socket[] 
+ []
+
+
+Overfull \hbox (1.30023pt too wide) in paragraph at lines 625--625
+[]                \OT1/cmtt/m/n/12 write_short in common_sock.c .. writes a sho
+rt to the socket[] 
+ []
+
+
+Overfull \hbox (32.17525pt too wide) in paragraph at lines 625--625
+[]        \OT1/cmtt/m/n/12 This function perfroms a RPC to the server which can
+cels a message to the[] 
+ []
+
+
+Overfull \hbox (19.82524pt too wide) in paragraph at lines 625--625
+[]        \OT1/cmtt/m/n/12 database.  It first opens a socket to the server stu
+b routine.  Then it[] 
+ []
+
+
+Overfull \hbox (13.65024pt too wide) in paragraph at lines 625--625
+[]        \OT1/cmtt/m/n/12 signals the server stub that the client wishes to ca
+ncel a message, by[] 
+ []
+
+
+Overfull \hbox (50.70026pt too wide) in paragraph at lines 625--625
+[]        \OT1/cmtt/m/n/12 writing the characters "DM"  to the socket.  Then it
+ writes the group number[] 
+ []
+
+
+Overfull \hbox (50.70026pt too wide) in paragraph at lines 625--625
+[]        \OT1/cmtt/m/n/12 the message is in, then the message number.  Then to
+ ensure that the message[] 
+ []
+
+[22]
+Overfull \hbox (50.70026pt too wide) in paragraph at lines 625--625
+[]        \OT1/cmtt/m/n/12 was canceled, it reads a response from the socket th
+at indicates whether the[] 
+ []
+
+
+Overfull \hbox (1.30023pt too wide) in paragraph at lines 625--625
+[]\OT1/cmtt/m/n/12 A timestamp vector is also sent to the server stub and an up
+dated version is[] 
+ []
+
+
+Overfull \hbox (19.82524pt too wide) in paragraph at lines 653--653
+[]                \OT1/cmtt/m/n/12 Fail ...... returned by function; indicates 
+success of function[] 
+ []
+
+
+Overfull \hbox (7.47523pt too wide) in paragraph at lines 653--653
+[]\OT1/cmtt/m/n/12 Calls:          OpenSocket in lib_my_rpc.c .... opens a sock
+et to server stub[] 
+ []
+
+
+Overfull \hbox (63.05026pt too wide) in paragraph at lines 653--653
+[]                \OT1/cmtt/m/n/12 write_data in common_sock.c ... writes a cha
+r array (buffer) to socket[] 
+ []
+
+
+Overfull \hbox (1.30023pt too wide) in paragraph at lines 653--653
+[]                \OT1/cmtt/m/n/12 write_short in common_sock.c .. writes a sho
+rt to the socket[] 
+ []
+
+
+Overfull \hbox (19.82524pt too wide) in paragraph at lines 653--653
+[]                \OT1/cmtt/m/n/12 read_data in common_sock.c .... reads a char
+ buffer from socket[] 
+ []
+
+
+Overfull \hbox (32.17525pt too wide) in paragraph at lines 653--653
+[]        \OT1/cmtt/m/n/12 This function perfroms a RPC to the server to retrie
+ve a message from the[] 
+ []
+
+
+Overfull \hbox (19.82524pt too wide) in paragraph at lines 653--653
+[]        \OT1/cmtt/m/n/12 database.  It first opens a socket to the server stu
+b routine.  Then it[] 
+ []
+
+
+Overfull \hbox (26.00024pt too wide) in paragraph at lines 653--653
+[]        \OT1/cmtt/m/n/12 signals the server stub that the client wishes to re
+trieve a message, by[] 
+ []
+
+
+Overfull \hbox (44.52525pt too wide) in paragraph at lines 653--653
+[]        \OT1/cmtt/m/n/12 writing the characters "RM" to the socket.  Then it 
+writes the group number[] 
+ []
+
+
+Overfull \hbox (19.82524pt too wide) in paragraph at lines 653--653
+[]        \OT1/cmtt/m/n/12 of the target message, then the message number.  The
+n it reads from the[] 
+ []
+
+
+Overfull \hbox (38.35025pt too wide) in paragraph at lines 653--653
+[]        \OT1/cmtt/m/n/12 socket the message header, and finally the message t
+ext.  If anything went[] 
+ []
+
+[23]
+Overfull \hbox (1.30023pt too wide) in paragraph at lines 653--653
+[]\OT1/cmtt/m/n/12 A timestamp vector is also sent to the server stub and an up
+dated version is[] 
+ []
+
+
+Overfull \hbox (19.82524pt too wide) in paragraph at lines 679--679
+[]                \OT1/cmtt/m/n/12 Fail ...... returned by function; indicates 
+success of function[] 
+ []
+
+
+Overfull \hbox (7.47523pt too wide) in paragraph at lines 679--679
+[]\OT1/cmtt/m/n/12 Calls:          OpenSocket in lib_my_rpc.c .... opens a sock
+et to server stub[] 
+ []
+
+
+Overfull \hbox (63.05026pt too wide) in paragraph at lines 679--679
+[]                \OT1/cmtt/m/n/12 write_data in common_sock.c ... writes a cha
+r array (buffer) to socket[] 
+ []
+
+
+Overfull \hbox (7.47523pt too wide) in paragraph at lines 679--679
+[]                \OT1/cmtt/m/n/12 write_short in common_sock.c..... write a sh
+ort to the socket[] 
+ []
+
+
+Overfull \hbox (50.70026pt too wide) in paragraph at lines 679--679
+[]        \OT1/cmtt/m/n/12 This function perfroms a RPC to the server to list m
+essages in the specified[] 
+ []
+
+
+Overfull \hbox (38.35025pt too wide) in paragraph at lines 679--679
+[]        \OT1/cmtt/m/n/12 group.  It opens a socket to the server stub routine
+.  Then it signals the[] 
+ []
+
+
+Overfull \hbox (63.05026pt too wide) in paragraph at lines 679--679
+[]        \OT1/cmtt/m/n/12 server stub that the client wishes to list messages,
+ by writing the characters[] 
+ []
+
+
+Overfull \hbox (56.87526pt too wide) in paragraph at lines 679--679
+[]        \OT1/cmtt/m/n/12 "DH" to the socket.  Then it writes the group number
+, then the maximum number[] 
+ []
+
+
+Overfull \hbox (38.35025pt too wide) in paragraph at lines 679--679
+[]        \OT1/cmtt/m/n/12 of messages allowed.  Now, it reads in number of mes
+sage headers.  It then[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 679--679
+[]        \OT1/cmtt/m/n/12 allocates a subject_list data type to the number of 
+message headers to be read.[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 679--679
+[]        \OT1/cmtt/m/n/12 If the memory can be allocated it then reads the lis
+t of message headers.  Then[] 
+ []
+
+
+Overfull \hbox (63.05026pt too wide) in paragraph at lines 679--679
+[]        \OT1/cmtt/m/n/12 to ensure that the list was retrieved correctly from
+ the data base, it reads a[] 
+ []
+
+
+Overfull \hbox (50.70026pt too wide) in paragraph at lines 679--679
+[]        \OT1/cmtt/m/n/12 A timestamp vector is also sent to the server stub a
+nd an updated version is[] 
+ []
+
+[24]
+Overfull \hbox (26.00024pt too wide) in paragraph at lines 700--700
+[]\OT1/cmtt/m/n/12 OutPuts:        *group .... group_list structure, contains l
+ist of group headers[] 
+ []
+
+
+Overfull \hbox (7.47523pt too wide) in paragraph at lines 700--700
+[]\OT1/cmtt/m/n/12 Calls:          OpenSocket in lib_my_rpc.c .... opens a sock
+et to server stub[] 
+ []
+
+
+Overfull \hbox (63.05026pt too wide) in paragraph at lines 700--700
+[]                \OT1/cmtt/m/n/12 write_data in common_sock.c ... writes a cha
+r array (buffer) to socket[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 700--700
+[]                \OT1/cmtt/m/n/12 read_data in common_sock.c .... reads a char
+ array (buffer) from socket[] 
+ []
+
+
+Overfull \hbox (44.52525pt too wide) in paragraph at lines 700--700
+[]        \OT1/cmtt/m/n/12 This function perfroms a RPC to the server to list t
+he groups from the data[] 
+ []
+
+
+Overfull \hbox (44.52525pt too wide) in paragraph at lines 700--700
+[]        \OT1/cmtt/m/n/12 base.  It first opens a socket to the server stub ro
+utine.  Then it signals[] 
+ []
+
+
+Overfull \hbox (26.00024pt too wide) in paragraph at lines 700--700
+[]        \OT1/cmtt/m/n/12 the server stub that the client wishes to list the g
+roups by writing the[] 
+ []
+
+
+Overfull \hbox (32.17525pt too wide) in paragraph at lines 700--700
+[]        \OT1/cmtt/m/n/12 characters "RG" to the socket. Then it reads the num
+ber of group headers,[] 
+ []
+
+
+Overfull \hbox (26.00024pt too wide) in paragraph at lines 700--700
+[]        \OT1/cmtt/m/n/12 allocates the group_list data structure and reads th
+e group headers into[] 
+ []
+
+
+Overfull \hbox (32.17525pt too wide) in paragraph at lines 700--700
+[]        \OT1/cmtt/m/n/12 that structure. A timestamp vector is also sent to t
+he server stub and an[] 
+ []
+
+
+Overfull \hbox (19.82524pt too wide) in paragraph at lines 727--727
+[]                \OT1/cmtt/m/n/12 Fail ...... returned by function; indicates 
+success of function[] 
+ []
+
+
+Overfull \hbox (13.65024pt too wide) in paragraph at lines 727--727
+[]\OT1/cmtt/m/n/12 Calls:          OpenSocket in lib_my_rpc.c ..... opens a soc
+ket to server stub[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 727--727
+[]                \OT1/cmtt/m/n/12 write_data in common_sock.c .... writes a ch
+ar array (buffer) to socket[] 
+ []
+
+
+Overfull \hbox (1.30023pt too wide) in paragraph at lines 727--727
+[]                \OT1/cmtt/m/n/12 write_short in common_sock.c.... write a sho
+rt to the socket[] 
+ []
+
+[25]
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 727--727
+[]                \OT1/cmtt/m/n/12 read_data in common_sock.c .... reads a char
+ array (buffer) from socket[] 
+ []
+
+
+Overfull \hbox (56.87526pt too wide) in paragraph at lines 727--727
+[]        \OT1/cmtt/m/n/12 This function perfroms a RPC to the server to test t
+he validity of a group in[] 
+ []
+
+
+Overfull \hbox (50.70026pt too wide) in paragraph at lines 727--727
+[]        \OT1/cmtt/m/n/12 the data base.  It first opens a socket to the serve
+r stub routine.  Then it[] 
+ []
+
+
+Overfull \hbox (56.87526pt too wide) in paragraph at lines 727--727
+[]        \OT1/cmtt/m/n/12 signals the server stub that the client wishes to te
+st a group's validity, by[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 727--727
+[]        \OT1/cmtt/m/n/12 writing the characters "TG" to the socket.  It then 
+sends the group number that[] 
+ []
+
+
+Overfull \hbox (56.87526pt too wide) in paragraph at lines 727--727
+[]        \OT1/cmtt/m/n/12 it wishes to test to the server stub.  If the group 
+is valid, the server stub[] 
+ []
+
+
+Overfull \hbox (63.05026pt too wide) in paragraph at lines 727--727
+[]        \OT1/cmtt/m/n/12 will send back a 0, which this routine reads from th
+e socket into the variable[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 727--727
+[]        \OT1/cmtt/m/n/12 Fail.  If the group is valid test_group will allocat
+e a structure and then read[] 
+ []
+
+
+Overfull \hbox (7.47523pt too wide) in paragraph at lines 727--727
+[]        \OT1/cmtt/m/n/12 the group name string from the socket.  The routine 
+then returns Fail[] 
+ []
+
+
+Overfull \hbox (32.17525pt too wide) in paragraph at lines 727--727
+[]        \OT1/cmtt/m/n/12 indicating to the salinas_client program whether the
+ test was successful.[] 
+ []
+
+
+Overfull \hbox (1.30023pt too wide) in paragraph at lines 727--727
+[]\OT1/cmtt/m/n/12 A timestamp vector is also sent to the server stub and an up
+dated version is[] 
+ []
+
+
+Overfull \hbox (26.00024pt too wide) in paragraph at lines 770--770
+[]   \OT1/cmtt/m/n/12 as robust as the news server it performs the same basic f
+unctions required of[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 770--770
+[]   \OT1/cmtt/m/n/12 a server. It lets clients connect to it and processes the
+ir requests. It establishes[] 
+ []
+
+[26]
+Overfull \hbox (56.87526pt too wide) in paragraph at lines 770--770
+[]   \OT1/cmtt/m/n/12 a socket to listen on with the establish command. It prin
+ts the host name and port[] 
+ []
+
+
+Overfull \hbox (26.00024pt too wide) in paragraph at lines 770--770
+[]   \OT1/cmtt/m/n/12 number it is listening on so that the client(s) and news 
+server can set their[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 770--770
+[]   \OT1/cmtt/m/n/12 environment variables accordingly. It then loops indefini
+tly sending each connection[] 
+ []
+
+
+Overfull \hbox (75.40027pt too wide) in paragraph at lines 770--770
+[]   \OT1/cmtt/m/n/12 to the process_dns_requests procedure. The DNS server has
+ a listen queue of 5 and can[] 
+ []
+
+
+Overfull \hbox (56.87526pt too wide) in paragraph at lines 770--770
+[]   \OT1/cmtt/m/n/12 server binding entries from the name server. It stores bi
+nding information and the[] 
+ []
+
+
+Overfull \hbox (50.70026pt too wide) in paragraph at lines 770--770
+[]   \OT1/cmtt/m/n/12 corresponding server entry name in a structure. The DNS s
+tores these stuctures in[] 
+ []
+
+[27]
+Overfull \hbox (7.47523pt too wide) in paragraph at lines 788--788
+[]     \OT1/cmtt/m/n/12 identifier of a new connection as an input and returns 
+a success or fail[] 
+ []
+
+
+Overfull \hbox (7.47523pt too wide) in paragraph at lines 788--788
+[]     \OT1/cmtt/m/n/12 integer value. For each connection it attempts to read 
+a two byte string[] 
+ []
+
+
+Overfull \hbox (13.65024pt too wide) in paragraph at lines 788--788
+[]     \OT1/cmtt/m/n/12 indicating the request of the caller. If it is an unide
+ntified request it[] 
+ []
+
+
+Overfull \hbox (26.00024pt too wide) in paragraph at lines 788--788
+[]     \OT1/cmtt/m/n/12 reads and write pertinent entry names and binding infor
+mation and calls the[] 
+ []
+
+
+Overfull \hbox (26.00024pt too wide) in paragraph at lines 788--788
+[]     \OT1/cmtt/m/n/12 appropriate DNS function to manipulate the list: dns_lo
+okup, add_dns_entry,[] 
+ []
+
+[28]
+Overfull \hbox (38.35025pt too wide) in paragraph at lines 804--804
+[]     \OT1/cmtt/m/n/12 call to destroy_dns_list. By doing this the DNS could i
+n theory re-initialize[] 
+ []
+
+
+Overfull \hbox (32.17525pt too wide) in paragraph at lines 804--804
+[]     \OT1/cmtt/m/n/12 the list when ever it desired. It then allocates the en
+try list stucture and[] 
+ []
+
+
+Overfull \hbox (50.70026pt too wide) in paragraph at lines 819--819
+[]     \OT1/cmtt/m/n/12 structure. This list points to NULL after a call to thi
+s function. This is done[] 
+ []
+
+[29]
+Overfull \hbox (63.05026pt too wide) in paragraph at lines 835--835
+[]     \OT1/cmtt/m/n/12 This function take an entryname string and returns bind
+ing information by address[] 
+ []
+
+
+Overfull \hbox (63.05026pt too wide) in paragraph at lines 835--835
+[]     \OT1/cmtt/m/n/12 along with a succes or fail integer value. It performs 
+a linear search though the[] 
+ []
+
+
+Overfull \hbox (50.70026pt too wide) in paragraph at lines 835--835
+[]     \OT1/cmtt/m/n/12 DNS_list comparing entrynames in the list with the prov
+ided entry. It returns a[] 
+ []
+
+
+Overfull \hbox (56.87526pt too wide) in paragraph at lines 835--835
+[]     \OT1/cmtt/m/n/12 success with binding information on the first match fou
+nd. It returns false if a[] 
+ []
+
+
+Overfull \hbox (50.70026pt too wide) in paragraph at lines 851--851
+[]     \OT1/cmtt/m/n/12 This function takes an entryname string and binding inf
+ormation and attempts to[] 
+ []
+
+
+Overfull \hbox (56.87526pt too wide) in paragraph at lines 851--851
+[]     \OT1/cmtt/m/n/12 add the entry to the DNS_list. It first makes a call to
+ dns\_lookup to determine[] 
+ []
+
+
+Overfull \hbox (26.00024pt too wide) in paragraph at lines 851--851
+[]     \OT1/cmtt/m/n/12 if the entry already exists. If it does then it returns
+ with a fail. If not[] 
+ []
+
+
+Overfull \hbox (32.17525pt too wide) in paragraph at lines 851--851
+[]     \OT1/cmtt/m/n/12 it reallocates the list with one more entry and appends
+ the new entry to the[] 
+ []
+
+[30]
+Overfull \hbox (44.52525pt too wide) in paragraph at lines 870--870
+[]     \OT1/cmtt/m/n/12 This function takes an entry name and returns a success
+ or fail integer value.[] 
+ []
+
+
+Overfull \hbox (38.35025pt too wide) in paragraph at lines 870--870
+[]     \OT1/cmtt/m/n/12 If a match is not found it returns with a fail. If it i
+s found it removes the[] 
+ []
+
+
+Overfull \hbox (32.17525pt too wide) in paragraph at lines 870--870
+[]     \OT1/cmtt/m/n/12 entry decrementing the entry count and returns success.
+ If there is only one[] 
+ []
+
+
+Overfull \hbox (26.00024pt too wide) in paragraph at lines 870--870
+[]     \OT1/cmtt/m/n/12 entry it frees the entry and decrements.  If there is m
+ore than one and the[] 
+ []
+
+
+Overfull \hbox (26.00024pt too wide) in paragraph at lines 870--870
+[]     \OT1/cmtt/m/n/12 entry is at the end of the list it reallocates the list
+ with one less entry[] 
+ []
+
+
+Overfull \hbox (44.52525pt too wide) in paragraph at lines 870--870
+[]     \OT1/cmtt/m/n/12 and decrements. If the entry is in the middle of the li
+st. It copys the entrys[] 
+ []
+
+
+Overfull \hbox (44.52525pt too wide) in paragraph at lines 870--870
+[]     \OT1/cmtt/m/n/12 after it to the address where it was found, effectively
+ overwritting the entry[] 
+ []
+
+
+Overfull \hbox (1.30023pt too wide) in paragraph at lines 891--891
+[]        \OT1/cmtt/m/n/12 char    ServerName[MAGIC_SIZE];                 // i
+.e. "CCS SERVER"[] 
+ []
+
+
+Overfull \hbox (69.22527pt too wide) in paragraph at lines 891--891
+[]        \OT1/cmtt/m/n/12 short   NumGroups;                      // number of
+ groups supported by server[] 
+ []
+
+[31]
+Overfull \hbox (32.17525pt too wide) in paragraph at lines 905--905
+[]        \OT1/cmtt/m/n/12 short   NumMessage;                     // x number 
+of messages in group.[] 
+ []
+
+
+Overfull \hbox (26.00024pt too wide) in paragraph at lines 905--905
+[]        \OT1/cmtt/m/n/12 short   NextNum;                        // number to
+ assign next message[] 
+ []
+
+
+Overfull \hbox (7.47523pt too wide) in paragraph at lines 927--927
+[]        \OT1/cmtt/m/n/12 int     MsgSize;                        // Number of
+ bytes in message[] 
+ []
+
+[32] [33] [34] [35] [36]
+Overfull \hbox (1.30023pt too wide) in paragraph at lines 1059--1059
+[]        \OT1/cmtt/m/n/12 This opens up the news archive and sets up all memor
+y structures and[] 
+ []
+
+
+Overfull \hbox (1.30023pt too wide) in paragraph at lines 1059--1059
+[]        \OT1/cmtt/m/n/12 initializes the cache. After this function completes
+ the database is[] 
+ []
+
+
+Overfull \hbox (19.82524pt too wide) in paragraph at lines 1082--1082
+[]        \OT1/cmtt/m/n/12 This adds a message to the database, returning 0 on 
+fail, 1 on success.[] 
+ []
+
+[37]
+Overfull \hbox (1.30023pt too wide) in paragraph at lines 1095--1095
+[]        \OT1/cmtt/m/n/12 This returns the message with the provided group and
+ message number.[] 
+ []
+
+
+Overfull \hbox (1.30023pt too wide) in paragraph at lines 1095--1095
+[]        \OT1/cmtt/m/n/12 Modified the tmpRec and returns the message. Returns
+ NULL if message[] 
+ []
+
+[38] [39] [40] [41] [42] [43] [44]
+Overfull \hbox (3.67926pt too wide) in paragraph at lines 1356--1359
+[]\OT1/cmr/m/n/12 This ar-bi-trate thread runs in an in-fi-nite loop and will n
+ot stop lis-ten-ing to the server[]socket
+ []
+
+[45] [46]
+Overfull \hbox (13.65024pt too wide) in paragraph at lines 1435--1435
+[]\OT1/cmtt/m/n/12 Calls Function:           resolve_my_dns, connect_to_service
+ , read-write data[] 
+ []
+
+
+Overfull \hbox (7.47523pt too wide) in paragraph at lines 1449--1449
+[]\OT1/cmtt/m/n/12 Calls Function:           resolve_my_dns, connect_to_service
+, read-write data[] 
+ []
+
+[47]
+Overfull \hbox (7.47523pt too wide) in paragraph at lines 1462--1462
+[]\OT1/cmtt/m/n/12 Calls Function:           resolve_my_dns, connect_to_service
+, read-write data[] 
+ []
+
+[48] [49] [50] [51] [52] [53]
+Underfull \hbox (badness 10000) in paragraph at lines 1651--1652
+
+ []
+
+[54] [55] [56] [57] [58] (asn4.aux) )
+Output written on asn4.dvi (58 pages, 103772 bytes).
